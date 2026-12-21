@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jean-Nicolas Boulay Desjardins</title>
-<meta name="description" content="Senior developer working in backend, platform and integration. Projects in infrastructure automation, API protocol design and aviation software.">
+<meta name="description" content="Senior developer working in backend, platform and integration. Open-source work on Quarkus and GraalVM; projects in infrastructure automation and aviation software.">
 <link rel="canonical" href="https://jean-nicolas.com/">
 <link rel="alternate" hreflang="en" href="https://jean-nicolas.com/">
 <link rel="alternate" hreflang="fr" href="https://jean-nicolas.com/fr/">
 <link rel="alternate" hreflang="x-default" href="https://jean-nicolas.com/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Jean-Nicolas Boulay Desjardins">
-<meta property="og:description" content="Senior developer working in backend, platform and integration. Projects in infrastructure automation, API protocol design and aviation software.">
+<meta property="og:description" content="Senior developer working in backend, platform and integration. Open-source work on Quarkus and GraalVM; projects in infrastructure automation and aviation software.">
 <meta property="og:url" content="https://jean-nicolas.com/">
 <meta property="og:site_name" content="Jean-Nicolas Boulay Desjardins">
 <meta property="og:locale" content="en_CA">
@@ -51,12 +51,17 @@ try {
       <a class="u-url" href="https://github.com/jnbdz">GitHub</a>
       <a class="u-url" href="https://www.linkedin.com/in/jean-nicolas-boulay/">LinkedIn</a>
       <a class="u-url" href="https://jeannicolasboulay.medium.com/">Medium</a>
-      <a href="/fr/" lang="fr" hreflang="fr">Français</a>
     </nav>
-    <div class="theme-switch" role="group" aria-label="Theme" hidden>
-      <button type="button" data-set-theme="dark" aria-pressed="false">Dark</button>
-      <button type="button" data-set-theme="light" aria-pressed="false">Light</button>
-      <button type="button" data-set-theme="system" aria-pressed="true">System</button>
+    <div class="masthead__site">
+      <nav class="lang-switch" aria-label="Language">
+        <span aria-current="page" lang="en">English</span>
+        <a href="/fr/" lang="fr" hreflang="fr">Français</a>
+      </nav>
+      <div class="theme-switch" role="group" aria-label="Theme" hidden>
+        <button type="button" data-set-theme="dark" aria-pressed="false">Dark</button>
+        <button type="button" data-set-theme="light" aria-pressed="false">Light</button>
+        <button type="button" data-set-theme="system" aria-pressed="true">System</button>
+      </div>
     </div>
   </div>
 </header>
@@ -73,6 +78,52 @@ try {
     </div>
   </section>
 
+  <section class="band" aria-labelledby="open-source">
+    <div class="wrap">
+      <h2 class="eyebrow" id="open-source">Open source contributions</h2>
+
+      <div class="strips">
+
+        <article class="strip">
+          <div class="strip__status">
+            <span class="strip__chip">Upstream</span>
+            <span class="strip__role">Member &amp; contributor</span>
+          </div>
+          <div class="strip__body">
+            <h3 class="strip__title"><a href="https://github.com/quarkusio/quarkus">Quarkus</a></h3>
+            <p class="strip__desc">Work on the framework itself, mostly Quarkus 4 modernization: replacing legacy bytecode-recorder patterns with runtime services that make initialization and service dependencies explicit, and removing compatibility workarounds that newer upstream versions made obsolete. When the problem lives in SmallRye or another dependency, the fix goes there.</p>
+            <p class="strip__stack">Java &middot; Quarkus &middot; CDI &middot; Vert.x &middot; SmallRye &middot; Native Image</p>
+          </div>
+        </article>
+
+        <article class="strip">
+          <div class="strip__status">
+            <span class="strip__chip">Quarkiverse</span>
+            <span class="strip__role">Creator &amp; maintainer</span>
+          </div>
+          <div class="strip__body">
+            <h3 class="strip__title"><a href="https://github.com/quarkiverse/quarkus-topaz">Quarkus Topaz</a></h3>
+            <p class="strip__desc">An extension that brings Topaz fine-grained authorization to reactive Quarkus applications: OPA/Rego policy evaluation and Zanzibar-style relationships, behind reactive gRPC clients built on Vert.x and Mutiny. REST endpoints and CDI methods are secured with annotations; Dev Services and health checks come with it.</p>
+            <p class="strip__stack">Java &middot; Quarkus &middot; Topaz &middot; OPA/Rego &middot; gRPC &middot; Mutiny</p>
+          </div>
+        </article>
+
+        <article class="strip">
+          <div class="strip__status">
+            <span class="strip__chip">Quarkiverse</span>
+            <span class="strip__role">Creator &amp; maintainer</span>
+          </div>
+          <div class="strip__body">
+            <h3 class="strip__title"><a href="https://github.com/quarkiverse/quarkus-http-tus">Quarkus HTTP TUS</a></h3>
+            <p class="strip__desc">An extension implementing the tus protocol for resumable HTTP uploads, server and client side, so an interrupted transfer picks up where it stopped. Storage backends plug in through a shared interface and are validated by a reusable compatibility test suite.</p>
+            <p class="strip__stack">Java &middot; Quarkus &middot; tus &middot; Vert.x &middot; REST</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
   <section class="band" aria-labelledby="projects">
     <div class="wrap">
       <h2 class="eyebrow" id="projects">Projects</h2>
@@ -81,25 +132,25 @@ try {
 
         <article class="strip">
           <div class="strip__status">
-            <span class="strip__chip strip__chip--live">In development</span>
-            <span class="strip__role">Creator</span>
+            <span class="strip__chip strip__chip--live">Alpha</span>
+            <span class="strip__role">Creator &amp; maintainer</span>
           </div>
           <div class="strip__body">
-            <h3 class="strip__title"><a href="https://amadla.org">Amadla</a></h3>
-            <p class="strip__desc">Infrastructure automation built around what an application needs rather than what an environment happens to be. Small UNIX-philosophy CLI tools pass JSON through a seven-stage pipeline — define, resolve secrets, provision, install, configure, template, verify — over a hierarchical YAML data model.</p>
-            <p class="strip__stack">Go &middot; YAML &middot; SQLite &middot; Terraform &middot; Ansible &middot; Vault</p>
+            <h3 class="strip__title"><a href="https://cruciblevm.org/">CrucibleVM</a></h3>
+            <p class="strip__desc">An experimental fork of GraalVM Community Edition that adds open-source profile-guided optimization (PGO) to native-image builds: collected profiles feed branch probabilities, inlining, virtual-call specialization and code layout. In the project's December 2026 benchmarks against Oracle GraalVM with PGO it reached about 10% higher Quarkus REST throughput, 40% higher Spring Boot throughput, and 17% lower geometric-mean execution time across 21 workloads — while trailing Oracle on some workloads and using more memory under load in others. Built with extensive help from AI coding tools; integration, review, testing and benchmarking are human-led.</p>
+            <p class="strip__stack">Java &middot; GraalVM CE &middot; Native Image &middot; PGO &middot; JFR &middot; Python</p>
           </div>
         </article>
 
         <article class="strip">
           <div class="strip__status">
-            <span class="strip__chip">Draft spec</span>
-            <span class="strip__role">Author</span>
+            <span class="strip__chip strip__chip--live">In development</span>
+            <span class="strip__role">Creator</span>
           </div>
           <div class="strip__body">
-            <h3 class="strip__title"><a href="https://vdprotocol.org">View Descriptor Protocol</a></h3>
-            <p class="strip__desc">A protocol that lets an API declare which templates render its responses, so the mapping lives in one place instead of being hardcoded into every client. Descriptors nest recursively, travel inline or in a Link header, and sit alongside REST, HAL and OData rather than replacing them.</p>
-            <p class="strip__stack">JSON &middot; HAL &middot; RFC 8288 &middot; OData</p>
+            <h3 class="strip__title"><a href="https://amadla.org">Amadla</a></h3>
+            <p class="strip__desc">Infrastructure automation built around what an application needs rather than what an environment happens to be. Resources and their requirements are described next to the application in HERY (Hierarchical Entity Relational YAML) and validated with JSON Schema. Small UNIX-philosophy CLI tools — HERY, Judge, Lay, Weaver, Unravel — pass JSON through a seven-stage pipeline: define, resolve secrets, provision, install, configure, template, verify.</p>
+            <p class="strip__stack">Go &middot; YAML &middot; JSON Schema &middot; SQLite &middot; Terraform &middot; Ansible &middot; Vault</p>
           </div>
         </article>
 
@@ -118,12 +169,48 @@ try {
         <article class="strip">
           <div class="strip__status">
             <span class="strip__chip strip__chip--live">In development</span>
+            <span class="strip__role">Creator</span>
+          </div>
+          <div class="strip__body">
+            <h3 class="strip__title"><a href="https://quarkword.org/">QuarkWord</a></h3>
+            <p class="strip__desc">WordPress concepts and functionality re-engineered in Java on Quarkus, as modular, reusable libraries rather than one monolith. Working components exist today; the larger platform is still taking shape.</p>
+            <p class="strip__stack">Java &middot; Quarkus &middot; CMS</p>
+          </div>
+        </article>
+
+        <article class="strip">
+          <div class="strip__status">
+            <span class="strip__chip strip__chip--live">In development</span>
+            <span class="strip__role">Contributor</span>
+          </div>
+          <div class="strip__body">
+            <h3 class="strip__title"><a href="https://github.com/SunsetERP">SunsetERP</a></h3>
+            <p class="strip__desc">An API-first, modular ERP built on Apache OFBiz and running on Quarkus. A collaborative initiative; I work on architecture, data models and service interfaces.</p>
+            <p class="strip__stack">Java &middot; Quarkus &middot; OFBiz &middot; OpenAPI</p>
+          </div>
+        </article>
+
+        <article class="strip">
+          <div class="strip__status">
+            <span class="strip__chip strip__chip--live">In development</span>
+            <span class="strip__role">Creator</span>
+          </div>
+          <div class="strip__body">
+            <h3 class="strip__title"><a href="https://github.com/SiteNetSoft/quarkus-modsecurity">Quarkus ModSecurity</a></h3>
+            <p class="strip__desc">A web application firewall inside the application itself: an extension that calls OWASP libmodsecurity from Java through the Foreign Function &amp; Memory API and runs rule processing in the Quarkus / Vert.x request path. Most of the work is in native resource lifetimes, callbacks, request-body buffering and safe cleanup.</p>
+            <p class="strip__stack">Java &middot; Quarkus &middot; libmodsecurity &middot; OWASP CRS &middot; FFM</p>
+          </div>
+        </article>
+
+        <article class="strip">
+          <div class="strip__status">
+            <span class="strip__chip">Library</span>
             <span class="strip__role">Maintainer</span>
           </div>
           <div class="strip__body">
-            <h3 class="strip__title"><a href="https://github.com/jnbdz/SunsetERP">SunsetERP</a></h3>
-            <p class="strip__desc">A RESTful ERP built on Apache OFBiz, running on Quarkus.</p>
-            <p class="strip__stack">Java &middot; Quarkus &middot; OFBiz</p>
+            <h3 class="strip__title"><a href="https://github.com/SiteNetSoft/olinguito-odata4">Olinguito OData 4</a></h3>
+            <p class="strip__desc">A community fork of a Java OData v4 library, maintained to keep standards-based service and client interoperability moving.</p>
+            <p class="strip__stack">Java &middot; OData v4 &middot; REST</p>
           </div>
         </article>
 
@@ -141,6 +228,7 @@ try {
 
       </div>
 
+      <p class="strip-note">More Quarkus extensions at various stages — decentralized identifiers, HTTP signatures, libvips, libphonenumber, iRODS, ActivityPub, AT Protocol, WebFinger, and a tus extension for htmx — live under <a href="https://github.com/SiteNetSoft">SiteNetSoft</a>.</p>
       <p class="strip-note">Older work — a set of MooTools plugins from 2011 — is <a href="/demos.html">kept in the archive</a>.</p>
     </div>
   </section>
@@ -179,7 +267,11 @@ try {
         </div>
         <div class="tech__row">
           <dt class="tech__term">Backend</dt>
-          <dd class="tech__desc">Spring Boot &middot; Quarkus &middot; GraalVM &middot; Apache OFBiz &middot; Apache Camel &middot; Spring Integration &middot; webMethods</dd>
+          <dd class="tech__desc">Spring Boot &middot; Quarkus &middot; Vert.x &middot; Mutiny &middot; gRPC &middot; GraalVM Native Image &middot; Java FFM &middot; Apache OFBiz &middot; Apache Camel &middot; Spring Integration &middot; webMethods</dd>
+        </div>
+        <div class="tech__row">
+          <dt class="tech__term">Frontend</dt>
+          <dd class="tech__desc">Angular &middot; htmx &middot; Alpine.js &middot; PatternFly &middot; Qute &middot; MapLibre</dd>
         </div>
         <div class="tech__row">
           <dt class="tech__term">Data</dt>
@@ -191,19 +283,19 @@ try {
         </div>
         <div class="tech__row">
           <dt class="tech__term">Cloud</dt>
-          <dd class="tech__desc">AWS — Lambda, Step Functions, Aurora, S3, API Gateway, CloudWatch, SES &middot; OVHcloud &middot; OpenShift &middot; DigitalOcean &middot; Linode</dd>
+          <dd class="tech__desc">AWS — Lambda, Glue, Step Functions, Aurora, S3, API Gateway, CloudWatch, SES &middot; OVHcloud &middot; OpenShift &middot; DigitalOcean &middot; Linode</dd>
         </div>
         <div class="tech__row">
           <dt class="tech__term">Security &amp; identity</dt>
-          <dd class="tech__desc">Keycloak &middot; OAuth2 &middot; OIDC &middot; JWT &middot; Vault &middot; OpenBao &middot; Snyk &middot; LDAP &middot; Ghidra</dd>
+          <dd class="tech__desc">Keycloak &middot; OAuth2 &middot; OIDC &middot; JWT &middot; Auth0 &middot; OPA/Rego &middot; Topaz &middot; Vault &middot; OpenBao &middot; Snyk &middot; LDAP &middot; Ghidra</dd>
         </div>
         <div class="tech__row">
           <dt class="tech__term">API &amp; spec</dt>
-          <dd class="tech__desc">OpenAPI &middot; JSON Schema &middot; HAL &middot; HATEOAS &middot; RFC 7807 &middot; OData &middot; microformats</dd>
+          <dd class="tech__desc">OpenAPI &middot; JSON Schema &middot; HAL &middot; HATEOAS &middot; RFC 9457 &middot; OData &middot; microformats</dd>
         </div>
         <div class="tech__row">
           <dt class="tech__term">Practice</dt>
-          <dd class="tech__desc">C4 model &middot; UML &middot; PlantUML &middot; D2 &middot; MkDocs &middot; GitHub Actions &middot; Jenkins</dd>
+          <dd class="tech__desc">C4 model &middot; UML &middot; PlantUML &middot; D2 &middot; MkDocs &middot; GitHub Actions &middot; Jenkins &middot; Argo CD</dd>
         </div>
       </dl>
     </div>
